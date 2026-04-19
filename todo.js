@@ -26,7 +26,6 @@ const addTask = (task) => {
 
 const listTask = () => {
     const tasks = loadTask()
-
     tasks.forEach((task, index) => {
         console.log(`${index + 1} - ${task}`)
     })
