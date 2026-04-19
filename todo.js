@@ -1,7 +1,6 @@
 const fs = require("fs")
 const filePath = "./task.json"
 
-
 const loadTask = ()=>{
     try {
         const dataBuffer = fs.readFileSync(filePath)
