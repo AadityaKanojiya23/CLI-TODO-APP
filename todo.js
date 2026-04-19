@@ -33,11 +33,8 @@ const listTask = () => {
 
 const removeTask = (taskToRemove) => {
     const tasks = loadTask()
-
     const filteredTasks = tasks.filter(task => task !== taskToRemove)
-
     saveTasks(filteredTasks)
-
     console.log(`Task removed: ${taskToRemove}`)
 }
 
