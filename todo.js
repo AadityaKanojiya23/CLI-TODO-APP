@@ -51,5 +51,4 @@ if( command === 'add'){
     removeTask(argument)
 }else{
     console.log('Command not found!');
-    
 }
