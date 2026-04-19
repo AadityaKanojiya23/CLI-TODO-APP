@@ -22,7 +22,6 @@ const addTask = (task) => {
     tasks.push(task)
     saveTasks(tasks)
     console.log(`Your Task Added :- ${task}`);
-    
 }
 
 const listTask = () => {
